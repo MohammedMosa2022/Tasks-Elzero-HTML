@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <form action="" method="get">
+            <label for="">Username</label>
+            <input type="text" autofocus required min="5" max="20">
+            <hr>
+            <label for="">Email</label>
+            <input type="email" value="o@o.com" readonly>
+            <hr>
+            <label for="tok" hidden>Token</label>
+            <input id="tok" type="hidden" value="b92f1fc2fce391ad7af633723afd3055">
+            <input type="reset" value="Empty">
+            <input type="submit" value="Send">
+            <hr>
+            <div>
+                <input id="PS" type="checkbox" value="Problem Solving" name="skills" checked>
+                <label for="PS">Problem Solving</label>
+            </div>
+            <div>
+                <input id="LT" type="checkbox" value="Logical Thinking" name="skills">
+                <label for="LT">Logical Thinking</label>
+            </div>
+            <div>
+                <input id="AS" type="checkbox" value="Advanced Search" name="skills">
+                <label for="AS">Advanced Search</label>
+            </div>
+            <div>
+                <input id="AI" type="checkbox" value="Analysis" name="skills">
+                <label for="AI">Analysis</label>
+            </div>
+            <div>
+                <input id="PL" type="checkbox" value="Planning" name="skills">
+                <label for="PL">Planning</label>
+            </div>
+            <hr>
+            <div>
+                <input id="FE" type="radio" value="Front-End Developer" name="job" checked>
+                <label for="FE">Front-End Developer</label>
+            </div>
+            <div>
+                <input id="BE" type="radio" value="Back-End Developer" name="job">
+                <label for="BE">Back-End Developer</label>
+            </div>
+            <div>
+                <input id="BA" type="radio" name="job">
+                <label for="BA">Business Analyst</label>
+            </div>
+            <div>
+                <input id="PM" type="radio" name="job">
+                <label for="PM">Project Manager</label>
+            </div>
+            <div>
+                <input id="SM" type="radio" name="job">
+                <label for="SM">Scrum Master</label>
+            </div>
+            <hr>
+            <label for="Language">Choose Book:</label>
+            <select name="Language" id="Language">
+                <optgroup label="PHP">
+                    <option value="5">v5.0</option>
+                    <option value="7">v7.0</option>
+                    <option value="8">v8.0</option>
+                </optgroup>
+                <optgroup label="Python">
+                    <option value="2">v2.0</option>
+                    <option value="3">v3.0</option>
+                    <option value="3.9">v3.9</option>
+                </optgroup>
+            </select>
+            <hr>
+            <textarea name="brief" id="" cols="40" rows="15" placeholder="Write Here Why You Want To Learn Programming"></textarea>
+            <hr>
+        </form>
+    </body>
+</html>
